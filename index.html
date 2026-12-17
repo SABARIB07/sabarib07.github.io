@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Portfolio of Sabari Vengadam B, Junior Developer building e-commerce websites on Shopify and WordPress.">
+<meta property="og:title" content="Sabari Vengadam Portfolio">
+<meta property="og:description" content="Portfolio of Sabari Vengadam B, Junior Developer building e-commerce websites on Shopify and WordPress.">
+<style>:root{padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Sabari Vengadam Portfolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: full-width color bands; type-led hero beside a remixable tile mosaic; projects as color panels; career as a commit graph. */
+:root{
+  --bg:#f4f5ff; --fg:#17143f; --muted:#55527a; --card:#ffffff;
+  --blue:#2a39bd; --tomato:#f46a45; --sun:#f8c146; --mint:#3cc4a4; --pink:#f3a8c9;
+  --ink:#17143f; --white:#ffffff;
+  --display:"Bricolage Grotesque","Trebuchet MS",sans-serif;
+  --body:"DM Sans",system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f0d2b;--fg:#eeedff;--muted:#aeabd6;--card:#1b1845;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f0d2b;--fg:#eeedff;--muted:#aeabd6;--card:#1b1845;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:400 17px/1.6 var(--body)}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1;margin:0;text-wrap:balance;letter-spacing:-.025em}
+h2{font-size:clamp(2.2rem,6vw,4rem)}
+h3{font-size:1.7rem}
+p{margin:0;max-width:62ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--tomato);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+
+.hero{background:var(--blue);color:var(--white);margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px)}
+nav{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;padding-block:22px}
+nav b{font:800 1.25rem var(--display)}
+nav div{display:flex;gap:20px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:3px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;align-items:center;padding-block:36px 72px}
+h1{font-size:clamp(3rem,7.4vw,5.8rem);line-height:.94}
+.lead{font-size:1.2rem;margin-block:26px 30px;max-width:46ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{font:700 1rem var(--body);padding:13px 24px;border-radius:99px;border:2px solid var(--ink);background:var(--sun);color:var(--ink);text-decoration:none;cursor:pointer;box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn.alt{background:var(--white)}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;width:100%;max-width:440px;justify-self:end}
+.tile{aspect-ratio:1;position:relative;overflow:hidden;border:0;padding:0;cursor:pointer;background:var(--a)}
+.tile i{position:absolute;inset:0;background:var(--b);transition:transform .5s cubic-bezier(.3,1.5,.5,1),border-radius .5s,background-color .5s;transform:rotate(var(--r))}
+.s0 i{border-radius:0 100% 0 0}
+.s1 i{border-radius:50%;inset:14%}
+.s2 i{clip-path:polygon(0 0,100% 100%,0 100%)}
+.s3 i{border-radius:0 0 999px 999px;bottom:50%}
+.hint{font:400 .8rem var(--mono);margin-top:12px;text-align:right;max-width:440px;margin-left:auto}
+
+.facts{background:var(--sun);color:var(--ink)}
+.facts dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:0;padding-block:30px}
+.facts dt{font:600 .78rem var(--mono)}
+.facts dd{margin:4px 0 0;font:800 1.35rem/1.2 var(--display)}
+
+section.block{padding-block:88px}
+.head{display:flex;flex-direction:column;gap:14px;margin-bottom:36px}
+.head p{color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px}
+.chip{font:600 .85rem var(--mono);padding:9px 16px;border-radius:99px;border:2px solid var(--fg);background:transparent;color:var(--fg);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.project{display:flex;flex-direction:column;background:var(--card);border-radius:28px;overflow:hidden;transition:opacity .25s}
+.project.dim{opacity:.28}
+.art{height:210px;position:relative;overflow:hidden}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.info{padding:28px;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:auto 0 0;list-style:none}
+.tags li{font:400 .78rem var(--mono);padding:4px 10px;border:1.5px solid var(--muted);border-radius:6px}
+.links{display:flex;gap:20px;flex-wrap:wrap;font-weight:700}
+
+.honors{background:var(--pink);color:var(--ink)}
+.honors .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;padding-block:80px}
+.honors h2{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:20px}
+.honors ul{margin:0;padding:0;list-style:none}
+.honors li{padding-block:14px;border-top:3px solid var(--ink)}
+
+.skills{background:var(--mint);color:var(--ink)}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+.cols h3{margin-bottom:14px;padding-bottom:12px;border-bottom:4px solid var(--ink)}
+.cols ul{list-style:none;margin:0;padding:0;font-size:1.15rem;font-weight:500}
+.cols li{padding-block:5px}
+
+.log{list-style:none;margin:0;padding:0}
+.log li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px}
+.rail{position:relative}
+.rail::before{content:"";position:absolute;left:26px;top:0;bottom:0;width:5px;background:var(--blue)}
+.rail::after{content:"";position:absolute;left:15px;top:4px;width:27px;height:27px;border-radius:50%;background:var(--c);border:5px solid var(--bg)}
+.log li:last-child .rail::before{bottom:auto;height:18px}
+.commit{padding-bottom:44px}
+.commit code{font:600 .8rem var(--mono);color:var(--muted);display:block;margin-bottom:8px}
+.commit h3{margin-bottom:8px}
+
+.contact{background:var(--tomato);color:var(--ink)}
+.contact .wrap{padding-block:90px;display:flex;flex-direction:column;gap:26px;align-items:flex-start}
+.contact h2{font-size:clamp(2.8rem,8vw,6rem);max-width:12ch}
+.email{font:600 clamp(1rem,3.5vw,1.6rem) var(--mono);user-select:all;overflow-wrap:anywhere}
+footer{background:var(--ink);color:var(--white);font:400 .8rem var(--mono)}
+footer .wrap{padding-block:22px}
+
+@media (max-width:960px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){
+  .hero-grid,.projects,.cols,.honors .wrap{grid-template-columns:minmax(0,1fr)}
+  .facts dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mosaic{justify-self:start}.hint{text-align:left;margin-left:0}
+  .art{height:170px}.info{padding:22px}
+  section.block{padding-block:60px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+section[id]{scroll-margin-top:60px}
+.line{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
+h1 .line>span{display:block;color:inherit;animation:rise .8s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d)}
+h1 .line.accent>span{color:var(--sun)}
+.swoosh{display:block;width:min(100%,5.2em);height:.22em;margin-top:.08em;overflow:visible}
+.swoosh path{fill:none;stroke:var(--mint);stroke-width:7;stroke-linecap:round;stroke-dasharray:1;animation:draw .9s .95s ease-out both}
+.lead,.btns{animation:fade .7s .55s both}.btns{animation-delay:.7s}
+.mosaic .tile{animation:pop .6s cubic-bezier(.2,1.4,.4,1) backwards;animation-delay:var(--d);transition:transform .2s,background-color .5s}
+.mosaic .tile:hover{transform:scale(1.07);z-index:1}
+@keyframes rise{from{transform:translateY(110%)}to{transform:none}}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes fade{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.4) rotate(-20deg)}to{opacity:1;transform:none}}
+
+.bar{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--ink);color:var(--white);padding-top:env(safe-area-inset-top,0px);transform:translateY(-105%);visibility:hidden;transition:transform .35s,visibility .35s}
+.bar.show{transform:none;visibility:visible}
+.bar nav{padding-block:12px;font-size:.95rem;gap:6px 18px}
+.bar nav b{font-size:1.05rem}
+.bar a[aria-current="true"]{color:var(--sun)}
+.progress{height:3px;background:var(--sun);transform-origin:left;transform:scaleX(0)}
+
+.ticker{background:var(--ink);color:var(--white);overflow:hidden;padding-block:14px}
+.track{display:flex;width:max-content;animation:slide 32s linear infinite}
+.ticker:hover .track{animation-play-state:paused}
+.track ul{display:flex;margin:0;padding:0;list-style:none}
+.track li{display:flex;align-items:center;gap:28px;padding-right:28px;font:600 .9rem var(--mono);white-space:nowrap}
+.track li::after{content:"";width:9px;height:9px;background:var(--tomato);transform:rotate(45deg)}
+.track li:nth-child(3n+2)::after{background:var(--sun)}
+.track li:nth-child(3n)::after{background:var(--mint)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+.project{transition:opacity .3s,translate .35s,box-shadow .35s;box-shadow:0 1px 0 rgb(23 20 63/.08)}
+.project:hover{translate:0 -8px;box-shadow:0 22px 40px -18px rgb(23 20 63/.35)}
+.art svg>*{transform-box:fill-box;transform-origin:center;transition:transform .8s cubic-bezier(.2,1.3,.4,1)}
+.project:hover .art svg>:nth-child(odd),.project.live .art svg>:nth-child(odd){transform:translate(0,-12px) rotate(8deg)}
+.project:hover .art svg>:nth-child(even),.project.live .art svg>:nth-child(even){transform:translate(8px,8px) scale(.93)}
+.cols li{transition:translate .2s}.cols li:hover{translate:8px 0}
+.rail::before{transform-origin:top;transform:scaleY(var(--p,1))}
+@media (max-width:760px){.bar nav b{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}.ticker{overflow-x:auto}}
+</style>
+</head>
+<body>
+
+<div class="bar" id="bar">
+  <div class="wrap"><nav aria-label="Quick"><b>Sabari Vengadam B</b><div><a href="#work">Work</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a href="#contact">Contact</a></div></nav></div>
+  <div class="progress" id="progress"></div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <nav aria-label="Main"><b>Sabari Vengadam B</b><div><a href="#work">Work</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a href="#contact">Contact</a></div></nav>
+    <div class="hero-grid">
+      <div>
+        <h1 aria-label="I build online stores from setup to launch."><span class="line" style="--d:.05s"><span>I build</span></span> <span class="line" style="--d:.15s"><span>online stores</span></span> <span class="line accent" style="--d:.25s"><span>from setup</span></span> <span class="line accent" style="--d:.35s"><span>to launch.</span></span><svg class="swoosh" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 14C70 4 190 2 296 10"/></svg></h1>
+        <p class="lead">I'm Sabari Vengadam, a junior developer working with Shopify and WordPress, with project experience in Vue.js, Python and PHP.</p>
+        <div class="btns"><a class="btn" href="#work">See my projects</a><a class="btn alt" href="#contact">Contact me</a></div>
+      </div>
+      <div>
+        <div class="mosaic" id="mosaic" role="group" aria-label="Colour mosaic. Select a tile to change it."></div>
+        <p class="hint">Tap a tile to remix it.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="ticker"><div class="track"><ul aria-label="Technologies"><li>Shopify</li><li>WordPress</li><li>Vue.js 3</li><li>TypeScript</li><li>JavaScript</li><li>Python</li><li>FastAPI</li><li>Django</li><li>PHP</li><li>MySQL</li><li>REST APIs</li></ul><ul aria-hidden="true"><li>Shopify</li><li>WordPress</li><li>Vue.js 3</li><li>TypeScript</li><li>JavaScript</li><li>Python</li><li>FastAPI</li><li>Django</li><li>PHP</li><li>MySQL</li><li>REST APIs</li></ul></div></div>
+
+<div class="facts"><div class="wrap"><dl>
+  <div><dt>Current role</dt><dd>Junior Developer, Digientrant</dd></div>
+  <div><dt>Experience</dt><dd>1 year, including internship</dd></div>
+  <div><dt>Based in</dt><dd>Erode, Tamil Nadu</dd></div>
+  <div><dt>Core platforms</dt><dd>Shopify and WordPress</dd></div>
+</dl></div></div>
+
+<main>
+<section class="block wrap" id="work">
+  <div class="head"><h2>Selected work</h2><p>Pick a technology to highlight the projects that use it.</p></div>
+  <div class="filters" id="filters" aria-label="Highlight by technology"></div>
+  <div class="projects">
+    <article class="project" data-tags="Vue.js,TypeScript,JavaScript,Python,FastAPI">
+      <div class="art" style="background:var(--pink)"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="150" cy="150" r="95" style="fill:var(--blue)"/><rect x="170" y="75" width="150" height="150" rx="24" style="fill:var(--sun)"/><circle cx="245" cy="150" r="34" style="fill:var(--ink)"/></svg></div>
+      <div class="info"><h3>Photography Event App</h3><p>An event page and an admin page for photography events, with a Python and FastAPI backend. The Vue 3 front end uses Vue Router and Vite, and talks to the backend through REST APIs.</p><ul class="tags"><li>Vue.js</li><li>TypeScript</li><li>JavaScript</li><li>Python</li><li>FastAPI</li></ul></div>
+    </article>
+    <article class="project" data-tags="Vue.js,PHP">
+      <div class="art" style="background:var(--blue)"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M60 250L160 60L260 250Z" style="fill:var(--mint)"/><path d="M180 250a90 90 0 0 1 180 0Z" style="fill:var(--tomato)"/><circle cx="290" cy="90" r="40" style="fill:var(--sun)"/></svg></div>
+      <div class="info"><h3>Divine Journey</h3><p>A North Indian tour website with a Vue.js front end and backend functionality written in PHP.</p><ul class="tags"><li>Vue.js</li><li>PHP</li></ul></div>
+    </article>
+    <article class="project" data-tags="Shopify">
+      <div class="art" style="background:var(--mint)"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M200 45L300 100L200 155L100 100Z" style="fill:var(--sun)"/><path d="M100 100L200 155V265L100 210Z" style="fill:var(--tomato)"/><path d="M300 100L200 155V265L300 210Z" style="fill:var(--ink)"/></svg></div>
+      <div class="info"><h3>Mymoon Bliss</h3><p>A 3D-themed e-commerce website on Shopify with an immersive storefront design.</p><ul class="tags"><li>Shopify</li></ul></div>
+    </article>
+    <article class="project" data-tags="Shopify">
+      <div class="art" style="background:var(--sun)"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="80" y="65" width="70" height="75" rx="16" style="fill:var(--tomato)"/><rect x="165" y="65" width="70" height="75" rx="16" style="fill:var(--pink)"/><rect x="250" y="65" width="70" height="75" rx="16" style="fill:var(--blue)"/><rect x="80" y="155" width="70" height="75" rx="16" style="fill:var(--ink)"/><rect x="165" y="155" width="70" height="75" rx="16" style="fill:var(--mint)"/><rect x="250" y="155" width="70" height="75" rx="16" style="fill:var(--tomato)"/></svg></div>
+      <div class="info"><h3>Little Bunny</h3><p>A customized Shopify store, including storefront setup and the product catalog.</p><ul class="tags"><li>Shopify</li></ul></div>
+    </article>
+    <article class="project" data-tags="WordPress">
+      <div class="art" style="background:var(--tomato)"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M55 40Q165 150 55 260H100Q210 150 100 40Z" style="fill:var(--sun)"/><path d="M120 40Q230 150 120 260H165Q275 150 165 40Z" style="fill:var(--pink)"/><path d="M185 40Q295 150 185 260H230Q340 150 230 40Z" style="fill:var(--blue)"/><path d="M250 40Q360 150 250 260H295Q405 150 295 40Z" style="fill:var(--ink)"/></svg></div>
+      <div class="info"><h3>VK Saree House</h3><p>An e-commerce website on WordPress for an online saree retail business.</p><ul class="tags"><li>WordPress</li></ul></div>
+    </article>
+    <article class="project" data-tags="HTML,CSS,JavaScript">
+      <div class="art" style="background:var(--ink)"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="75" y="60" width="110" height="85" rx="0" style="fill:var(--mint)"/><rect x="195" y="60" width="130" height="85" rx="0" style="fill:var(--pink)"/><rect x="75" y="155" width="160" height="90" rx="0" style="fill:var(--blue)"/><rect x="245" y="155" width="80" height="90" rx="0" style="fill:var(--sun)"/></svg></div>
+      <div class="info"><h3>Ceramic Xperts</h3><p>A static business website that showcases the company’s products and services.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+    </article>
+  </div>
+</section>
+
+<section class="skills" id="skills"><div class="wrap" style="padding-block:80px">
+  <div class="head"><h2>Toolbox</h2></div>
+  <div class="cols">
+    <div><h3>E-commerce</h3><ul><li>Shopify</li><li>WordPress</li><li>Theme customization</li><li>Product catalog management</li><li>Pricing and inventory listings</li><li>Plugin and app configuration</li><li>Payment and shipping setup</li><li>Product filtering</li></ul></div>
+    <div><h3>Frontend</h3><ul><li>Vue.js 3</li><li>Vue Router</li><li>Vite</li><li>TypeScript</li><li>JavaScript</li><li>HTML and CSS</li></ul></div>
+    <div><h3>Backend and data</h3><ul><li>Python</li><li>FastAPI</li><li>Django</li><li>PHP</li><li>REST APIs and Axios</li><li>MySQL</li></ul></div>
+    <div><h3>Practices</h3><ul><li>Website maintenance</li><li>QA testing</li><li>Agile teamwork</li></ul></div>
+  </div>
+</div></section>
+
+<section class="block wrap" id="journey">
+  <div class="head"><h2>My commit history</h2><p>Newest first.</p></div>
+  <ol class="log">
+    <li style="--c:var(--tomato)"><div class="rail"></div><div class="commit"><code>HEAD · Jan 2026 to present</code><h3>Junior Developer, Digientrant</h3><p>Coimbatore. I deliver client stores on Shopify and WordPress from setup to launch, customize themes to match each brand, manage catalogs, pricing and inventory for multiple live stores, and set up payments, shipping and filtering with an Agile team of designers and senior developers.</p></div></li>
+    <li style="--c:var(--sun)"><div class="rail"></div><div class="commit"><code>Nov 2025 to Jan 2026</code><h3>Junior Developer Intern, Digientrant</h3><p>Supported front-end customization, site configuration and QA testing on live projects. Moved to a full-time role on performance, ahead of the standard internship timeline.</p></div></li>
+    <li style="--c:var(--mint)"><div class="rail"></div><div class="commit"><code>2021 to 2025</code><h3>B.E. Electronics and Communication Engineering</h3><p>Kongu Engineering College, Erode.</p></div></li>
+    <li style="--c:var(--pink)"><div class="rail"></div><div class="commit"><code>initial commit · 2020 to 2021</code><h3>Higher Secondary Certificate</h3><p>SSM Matric Higher Secondary School, Namakkal.</p></div></li>
+  </ol>
+</section>
+
+<section class="honors"><div class="wrap">
+  <div><h2>Award</h2><ul><li><h3>Second prize, Proof of Concept event</h3><p style="margin-top:12px">Won a cash award for a sensor-controlled wheelchair designed to improve mobility for differently-abled people.</p></li></ul></div>
+  <div><h2>Certifications</h2><ul><li><b>Python Full Stack Development</b><br>SLA Institute, Chennai</li><li><b>Fundamentals of Micro and Nanofabrication</b><br>NPTEL</li><li><b>Introduction to Industry 4.0 in IoT</b><br>NPTEL</li></ul></div>
+</div></section>
+</main>
+
+<section class="contact" id="contact"><div class="wrap">
+  <h2>Let's work together.</h2>
+  <p class="email" id="email">sabarivengadam07@gmail.com</p>
+  <button class="btn alt" id="copy" type="button">Copy email</button>
+  <p>Find me on LinkedIn as <b>Sabari Vengadam</b>.</p>
+</div></section>
+<footer><div class="wrap">Sabari Vengadam B, 2026</div></footer>
+
+<script>
+(()=>{
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const colors=['--tomato','--sun','--mint','--pink','--white','--ink'];
+const m=document.getElementById('mosaic');
+let seed=11;const rnd=n=>{seed=(seed*16807)%2147483647;return seed%n};
+function paint(t,r){
+  const a=r(6);const b=(a+1+r(5))%6;
+  t.style.setProperty('--a',`var(${colors[a]})`);t.style.setProperty('--b',`var(${colors[b]})`);
+  t.style.setProperty('--r',r(4)*90+'deg');t.className='tile s'+r(4);
+}
+for(let i=0;i<16;i++){
+  const t=document.createElement('button');t.type='button';t.setAttribute('aria-label','Remix tile '+(i+1));
+  t.appendChild(document.createElement('i'));paint(t,rnd);t.style.setProperty('--d',(.2+(i%4+(i>>2))*.08)+'s');
+  t.onclick=()=>paint(t,n=>Math.random()*n|0);m.appendChild(t);
+}
+const projects=[...document.querySelectorAll('.project')];
+const tags=['All','Shopify','WordPress','Vue.js','Python','PHP','JavaScript'];
+const f=document.getElementById('filters');
+tags.forEach(tag=>{
+  const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=tag;
+  b.setAttribute('aria-pressed',tag==='All');
+  b.onclick=()=>{
+    [...f.children].forEach(c=>c.setAttribute('aria-pressed',c===b));
+    const old=new Map(projects.map(p=>[p,p.getBoundingClientRect()]));
+    const hit=p=>tag==='All'||p.dataset.tags.split(',').includes(tag);
+    [...projects].sort((x,y)=>hit(y)-hit(x)).forEach(p=>{p.classList.toggle('dim',!hit(p));p.parentNode.appendChild(p)});
+    if(!still) projects.forEach(p=>{const o=old.get(p),n=p.getBoundingClientRect();
+      p.animate([{transform:`translate(${o.left-n.left}px,${o.top-n.top}px)`},{transform:'none'}],{duration:550,easing:'cubic-bezier(.2,.8,.2,1)'})});
+  };
+  f.appendChild(b);
+});
+const c=document.getElementById('copy'),e=document.getElementById('email');
+c.onclick=async()=>{
+  try{await navigator.clipboard.writeText(e.textContent);c.textContent='Copied'}
+  catch{getSelection().selectAllChildren(e);c.textContent='Email selected, press copy'}
+};
+
+let hover=false;m.onpointerenter=()=>hover=true;m.onpointerleave=()=>hover=false;
+if(!still) setInterval(()=>{if(!hover&&!document.hidden&&scrollY<innerHeight)paint(m.children[Math.random()*16|0],n=>Math.random()*n|0)},1400);
+
+if(!still&&'IntersectionObserver'in window){
+  const io=new IntersectionObserver(es=>{let k=0;es.forEach(x=>{if(!x.isIntersecting)return;io.unobserve(x.target);
+    x.target.animate([{opacity:0,transform:'translateY(36px)'},{opacity:1,transform:'none'}],{duration:700,delay:k++*90,easing:'cubic-bezier(.2,.8,.2,1)',fill:'backwards'})})},{threshold:.12});
+  document.querySelectorAll('.facts dl>div,.head,.project,.cols>div,.commit,.honors li,.contact .wrap>*').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight)io.observe(el)});
+  const touch=matchMedia('(hover: none)').matches;
+  if(touch){const lv=new IntersectionObserver(es=>es.forEach(x=>x.target.classList.toggle('live',x.isIntersecting)),{threshold:.75});projects.forEach(p=>lv.observe(p))}
+}
+
+const bar=document.getElementById('bar'),prog=document.getElementById('progress'),hero=document.querySelector('.hero');
+const links=[...bar.querySelectorAll('a')],rows=[...document.querySelectorAll('.log li')];
+function onScroll(){
+  bar.classList.toggle('show',hero.getBoundingClientRect().bottom<60);
+  const max=document.documentElement.scrollHeight-innerHeight;
+  prog.style.transform=`scaleX(${max>0?Math.min(1,scrollY/max):0})`;
+  let cur=null;links.forEach(l=>{if(document.querySelector(l.hash).getBoundingClientRect().top<innerHeight*.4)cur=l});
+  if(max-scrollY<4)cur=links[links.length-1];
+  links.forEach(l=>l.setAttribute('aria-current',l===cur));
+  if(!still)rows.forEach(r=>{const b=r.getBoundingClientRect();r.style.setProperty('--p',Math.max(0,Math.min(1,(innerHeight*.75-b.top)/b.height)))});
+}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+})();
+</script>
+
+</body>
+</html>
